@@ -14,7 +14,7 @@ export const brand = {
 export const contactInfo = {
   phone: "+91 9179241042",
   phoneHref: "tel:+919179241042",
-  email: "hello@1dollarmoffee.com",
+  email: "info@1dollarmoffee.com",
   instagramHandle: "@1dollarmoffee",
   instagramUrl: "https://www.instagram.com/1dollarmoffee/",
 };

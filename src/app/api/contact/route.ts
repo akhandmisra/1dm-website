@@ -56,7 +56,7 @@ export async function POST(request: Request) {
   }
 
   const port = Number(SMTP_PORT ?? 465);
-  const to = CONTACT_TO_EMAIL || "hello@1dollarmoffee.com";
+  const to = CONTACT_TO_EMAIL || "info@1dollarmoffee.com";
 
   try {
     const transporter = nodemailer.createTransport({

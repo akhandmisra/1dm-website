@@ -130,9 +130,13 @@ body {
   }
 }
 
-/* Menu page pagination — gives the flipping leaf a real 3D context so the
-   rotateY turn (see MenuPager) renders as a fold around the spine instead
-   of a flat skew. */
+/* Menu page pagination — the perspective on this wrapper is what makes the
+   rotateY turn on the leaf inside (see MenuPager) render as a fold around
+   the spine instead of a flat skew. Deliberately no transform-style:
+   preserve-3d here: only one leaf is ever mounted at a time (AnimatePresence
+   mode="wait" fully unmounts the outgoing one first), so there's no second
+   3D layer that needs to share this space.
+*/
 .menu-pager-stage {
   transform-style: preserve-3d;
 }
